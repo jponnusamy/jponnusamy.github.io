@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayaram Ponnusamy | Enterprise Solution Architect & Program Manager</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            slate: { 950: '#090d16' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass-card {
+      background: rgba(30, 41, 59, 0.55);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-200 antialiased selection:bg-sky-500/30 selection:text-sky-200">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#home" class="font-bold text-lg tracking-tight text-white">
+        JP<span class="text-sky-400">.</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#expertise" class="hover:text-white transition">Expertise</a>
+        <a href="#projects" class="hover:text-white transition">Key Initiatives</a>
+        <a href="#certifications" class="hover:text-white transition">Credentials</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-sky-500/10 text-sky-400 border border-sky-500/30 hover:bg-sky-500 hover:text-slate-950 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-32 pb-20 md:pt-44 md:pb-28 px-6 relative overflow-hidden">
+    <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-sky-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto relative">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs font-medium text-sky-400 mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Doha, Qatar &bull; Enterprise DAM &amp; Cloud Architecture
+      </div>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.1] max-w-4xl">
+        Jayaram Ponnusamy
+      </h1>
+      <p class="mt-4 text-xl sm:text-2xl font-semibold gradient-text max-w-3xl">
+        Solution Architect &amp; Program Manager — Enterprise Digital Asset Management, Cloud Migrations &amp; Event-Driven Integrations
+      </p>
+      <p class="mt-6 text-base sm:text-lg text-slate-400 max-w-2xl leading-relaxed">
+        PMP-certified technology leader specializing in OpenText Media Management (OTMM), enterprise cloud transformation on Microsoft Azure, real-time Solace event-driven architectures, and automated database/configuration migration tooling.
+      </p>
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <a href="#projects" class="px-6 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition shadow-lg shadow-sky-500/20">
+          Explore Initiatives
+        </a>
+        <a href="#expertise" class="px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 font-semibold text-sm border border-slate-800 transition">
+          Core Architecture Stack
+        </a>
+      </div>
+
+      <!-- Metrics Strip -->
+      <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-2xl font-bold text-white">OTMM 16 &rarr; 25+</div>
+          <div class="text-xs text-slate-400 mt-1">Enterprise DAM Upgrades &amp; Cloud Migration</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-2xl font-bold text-white">PMP&reg;</div>
+          <div class="text-xs text-slate-400 mt-1">Certified Project Management Professional</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-2xl font-bold text-white">Solace</div>
+          <div class="text-xs text-slate-400 mt-1">Certified Solutions Consultant (EDA &amp; Mesh)</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-2xl font-bold text-white">Azure &amp; J2EE</div>
+          <div class="text-xs text-slate-400 mt-1">Custom Migration &amp; REST API Tooling</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 border-t border-slate-900">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-12 items-start">
+      <div class="md:col-span-5">
+        <h2 class="text-sm font-semibold uppercase tracking-widest text-sky-400">Executive Profile</h2>
+        <h3 class="text-3xl font-bold text-white mt-2">Bridging Enterprise Program Governance with Deep Systems Engineering</h3>
+      </div>
+      <div class="md:col-span-7 space-y-4 text-slate-400 leading-relaxed">
+        <p>
+          With extensive experience leading enterprise Web Content Management (WCM), Customer Experience Management (CXM), and Digital Asset Management (DAM) programs, I operate at the intersection of strategic program delivery and hands-on solution architecture.
+        </p>
+        <p>
+          Currently serving as an Application System Administrator and Solution Architect for <strong class="text-slate-200">OpenText Media Management (OTMM)</strong> in Doha, Qatar, I architect end-to-end cloud migrations, design high-throughput storage and network topologies, and build custom J2EE/REST migration utilities that eliminate manual upgrade bottlenecks.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Expertise (Interactive Filter Tabs) -->
+  <section id="expertise" class="py-20 px-6 border-t border-slate-900 bg-slate-900/30">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <h2 class="text-sm font-semibold uppercase tracking-widest text-sky-400">Technical &amp; Delivery Stack</h2>
+          <h3 class="text-3xl font-bold text-white mt-2">Core Capabilities</h3>
+        </div>
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-2" id="skill-filters">
+          <button data-filter="all" class="filter-btn active px-4 py-2 rounded-lg text-xs font-semibold bg-sky-500 text-slate-950 transition">All Domains</button>
+          <button data-filter="dam" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-slate-400 border border-slate-800 hover:text-white transition">Enterprise DAM &amp; Content</button>
+          <button data-filter="cloud" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-slate-400 border border-slate-800 hover:text-white transition">Cloud &amp; Integration</button>
+          <button data-filter="dev" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-slate-400 border border-slate-800 hover:text-white transition">Engineering &amp; DevSecOps</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="skills-grid">
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="dam">
+          <div class="text-sky-400 font-semibold text-sm mb-2">OpenText Ecosystem</div>
+          <h4 class="text-lg font-bold text-white">OTMM &amp; OTDS Architecture</h4>
+          <p class="text-sm text-slate-400 mt-2">Administration, security policies, metadata modeling, and multi-version upgrades across OTMM 16.2, 24.4, and 25.4+ alongside OpenText Directory Services (OTDS) and Nuxeo DAM.</p>
+        </div>
+
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="cloud">
+          <div class="text-indigo-400 font-semibold text-sm mb-2">Event-Driven Architecture</div>
+          <h4 class="text-lg font-bold text-white">Solace Broker &amp; Agentic Mesh</h4>
+          <p class="text-sm text-slate-400 mt-2">Real-time enterprise messaging using Solace PubSub+, MQTT, REST APIs, and Salesforce integrations for decoupled, resilient digital ecosystems.</p>
+        </div>
+
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="cloud">
+          <div class="text-sky-400 font-semibold text-sm mb-2">Cloud Infrastructure</div>
+          <h4 class="text-lg font-bold text-white">Azure Cloud &amp; Storage Sizing</h4>
+          <p class="text-sm text-slate-400 mt-2">Hybrid cloud migration planning, ExpressRoute bandwidth sizing, Azure NetApp Files high-throughput media repositories, and network communication matrices.</p>
+        </div>
+
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="dev">
+          <div class="text-purple-400 font-semibold text-sm mb-2">Custom Migration Tooling</div>
+          <h4 class="text-lg font-bold text-white">J2EE, REST &amp; SQL Server</h4>
+          <p class="text-sm text-slate-400 mt-2">Building bespoke Java/J2EE utilities leveraging OpenText JAR libraries and Swagger REST JSON to automate repository mapping and SQL Server 2016-to-2022 upgrades.</p>
+        </div>
+
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="dam">
+          <div class="text-emerald-400 font-semibold text-sm mb-2">Rich Media &amp; 3D Pipelines</div>
+          <h4 class="text-lg font-bold text-white">3D Previews &amp; RAW Transcoding</h4>
+          <p class="text-sm text-slate-400 mt-2">Automated 3D asset rendering pipelines (Blender integration for 5GB+ .OBJ assets) and high-resolution video proxy workflows (RED RAW .R3D, FFmpeg, Vantage).</p>
+        </div>
+
+        <div class="skill-card glass-card rounded-2xl p-6" data-category="dev">
+          <div class="text-amber-400 font-semibold text-sm mb-2">Platform Engineering</div>
+          <h4 class="text-lg font-bold text-white">Containers &amp; DevSecOps</h4>
+          <p class="text-sm text-slate-400 mt-2">Windows Server 2025, PowerShell automation, Docker, Podman, Jenkins CI/CD, SonarQube, Trivy, and AI-assisted developer workflows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Initiatives / Projects -->
+  <section id="projects" class="py-20 px-6 border-t border-slate-900">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-sm font-semibold uppercase tracking-widest text-sky-400">Architecture &amp; Engineering Highlights</h2>
+      <h3 class="text-3xl font-bold text-white mt-2 mb-10">Selected Initiatives</h3>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-sky-500/10 text-sky-400 border border-sky-500/20">Cloud &amp; Platform Modernization</span>
+            <h4 class="text-xl font-bold text-white mt-4">OTMM 16.2 to 25.4+ Azure Cloud Migration</h4>
+            <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+              Leading end-to-end architecture for migrating a mission-critical on-premises OpenText Media Management environment to Microsoft Azure, defining ExpressRoute throughput, Azure NetApp Files storage tiers, and zero-trust firewall matrices.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2 text-xs text-slate-400">
+            <span class="px-2 py-1 rounded bg-slate-900">OTMM 25.4</span>
+            <span class="px-2 py-1 rounded bg-slate-900">Azure NetApp Files</span>
+            <span class="px-2 py-1 rounded bg-slate-900">ExpressRoute</span>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">Custom Migration Software</span>
+            <h4 class="text-xl font-bold text-white mt-4">Enterprise J2EE &amp; XML Configuration Migration Suite</h4>
+            <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+              Engineered custom utilities using OpenText APIs, Swagger REST JSON, and OTMM JAR libraries to map asset metadata, repository paths, roles, security policies, and property templates across SQL Server 2016 and 2022 environments.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2 text-xs text-slate-400">
+            <span class="px-2 py-1 rounded bg-slate-900">Java / J2EE</span>
+            <span class="px-2 py-1 rounded bg-slate-900">REST / JSON</span>
+            <span class="px-2 py-1 rounded bg-slate-900">SQL Server 2022</span>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-purple-500/10 text-purple-400 border border-purple-500/20">Media Ingestion &amp; 3D</span>
+            <h4 class="text-xl font-bold text-white mt-4">3D &amp; High-Bitrate Video DAM Pipeline</h4>
+            <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+              Architected automated preview generation integrating Blender with OTMM for large 5GB+ .OBJ 3D assets, alongside specialized transcoding workflows for proprietary RED RAW (.R3D) cinema footage.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2 text-xs text-slate-400">
+            <span class="px-2 py-1 rounded bg-slate-900">Blender 3D</span>
+            <span class="px-2 py-1 rounded bg-slate-900">RED RAW (.R3D)</span>
+            <span class="px-2 py-1 rounded bg-slate-900">DAM Workflows</span>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Program Management</span>
+            <h4 class="text-xl font-bold text-white mt-4">Enterprise WCM, CXM &amp; Event Architecture Delivery</h4>
+            <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+              Directed multi-stream enterprise software programs spanning Web Content Management, Customer Experience platforms, and Solace-based event-driven integrations across cross-functional engineering teams.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2 text-xs text-slate-400">
+            <span class="px-2 py-1 rounded bg-slate-900">PMP Governance</span>
+            <span class="px-2 py-1 rounded bg-slate-900">Solace PubSub+</span>
+            <span class="px-2 py-1 rounded bg-slate-900">WCM / CXM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="py-20 px-6 border-t border-slate-900 bg-slate-900/30">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-sm font-semibold uppercase tracking-widest text-sky-400">Verified Credentials</h2>
+      <h3 class="text-3xl font-bold text-white mt-2 mb-8">Certifications</h3>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="glass-card rounded-2xl p-6 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 font-bold text-lg shrink-0">
+            PMP
+          </div>
+          <div>
+            <h4 class="font-bold text-white">Project Management Professional (PMP)&reg;</h4>
+            <p class="text-sm text-slate-400">Project Management Institute (PMI)</p>
+          </div>
+        </div>
+        <div class="glass-card rounded-2xl p-6 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-lg shrink-0">
+            SC
+          </div>
+          <div>
+            <h4 class="font-bold text-white">Solace Certified Solutions Consultant</h4>
+            <p class="text-sm text-slate-400">Event-Driven Architecture &amp; Solace PubSub+</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <footer id="contact" class="py-20 px-6 border-t border-slate-900">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div>
+        <h3 class="text-2xl font-bold text-white">Let's Connect</h3>
+        <p class="text-slate-400 mt-2 max-w-md text-sm">
+          Open to discussions on Enterprise DAM architecture, OpenText Media Management migrations, Azure cloud strategy, and event-driven systems.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-4">
+        <a href="https://github.com/jponnusamy" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-sm font-semibold text-white transition">
+          GitHub (@jponnusamy)
+        </a>
+        <!-- Replace # below with your LinkedIn URL or mailto:you@email.com -->
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-sm font-semibold text-slate-950 transition">
+          LinkedIn Profile
+        </a>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto mt-12 pt-8 border-t border-slate-900 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-4">
+      <span>&copy; <span id="year"></span> Jayaram Ponnusamy. All rights reserved.</span>
+      <span>Doha, Qatar</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Filtering & Year Script -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const skillCards = document.querySelectorAll('.skill-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-sky-500', 'text-slate-950');
+          b.classList.add('bg-slate-900', 'text-slate-400');
+        });
+        btn.classList.remove('bg-slate-900', 'text-slate-400');
+        btn.classList.add('bg-sky-500', 'text-slate-950');
+
+        const filter = btn.getAttribute('data-filter');
+        skillCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
